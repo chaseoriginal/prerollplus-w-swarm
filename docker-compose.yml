@@ -16,7 +16,7 @@ services:
         constraints:
         - node.labels.deployment.target.prerollplus == true
       restart_policy:
-        condition: on-failure
+        condition: any
     volumes:
     - prerollplus-w-swarm_prerollplus_config:/config
     - /media/Multimedia/Pre-Rolls/:/prerolls
